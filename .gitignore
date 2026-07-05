@@ -1,0 +1,15 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno (contraseñas, no se sube)
+.env
+
+# Archivos de sistema
+.DS_Store
+
+# Build de Vite
+app/dist/
+
+# Logs
+*.log
+
